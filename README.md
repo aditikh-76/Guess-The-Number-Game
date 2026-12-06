@@ -12,7 +12,7 @@ The game provides hints to help players figure out whether their guess is too hi
 <img width="657" height="303" alt="Screenshot-1" src="https://github.com/user-attachments/assets/90c95b25-9a9a-4108-bea5-5f1362ff8a06" />
 
 2. Enter Your Guess
-"<img width="1298" height="346" alt="Screenshot-2" src="https://github.com/user-attachments/assets/e1523c05-a621-4432-88c3-ddf33db446ea" />
+<img width="1298" height="346" alt="Screenshot-2" src="https://github.com/user-attachments/assets/e1523c05-a621-4432-88c3-ddf33db446ea" />
 
 3. Too High
 <img width="1261" height="351" alt="Screenshot-3" src="https://github.com/user-attachments/assets/dfcfa35e-f2c9-42aa-a06d-55a25dac94f5" />
