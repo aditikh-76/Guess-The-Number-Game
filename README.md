@@ -9,22 +9,19 @@ The game provides hints to help players figure out whether their guess is too hi
 
 ## 📸 Screenshot
 1. Game Interface
-<img src="<img width="657" height="303" alt="Screenshot-1" src="https://github.com/user-attachments/assets/90c95b25-9a9a-4108-bea5-5f1362ff8a06" />
+<img width="657" height="303" alt="Screenshot-1" src="https://github.com/user-attachments/assets/90c95b25-9a9a-4108-bea5-5f1362ff8a06" />
 
 2. Enter Your Guess
-<img src="<img width="1298" height="346" alt="Screenshot-2" src="https://github.com/user-attachments/assets/e1523c05-a621-4432-88c3-ddf33db446ea" />
+"<img width="1298" height="346" alt="Screenshot-2" src="https://github.com/user-attachments/assets/e1523c05-a621-4432-88c3-ddf33db446ea" />
 
 3. Too High
-
-<img src="<img width="1261" height="351" alt="Screenshot-3" src="https://github.com/user-attachments/assets/dfcfa35e-f2c9-42aa-a06d-55a25dac94f5" />
+<img width="1261" height="351" alt="Screenshot-3" src="https://github.com/user-attachments/assets/dfcfa35e-f2c9-42aa-a06d-55a25dac94f5" />
 
 4. Too Low
-
-<img src="<img width="1237" height="355" alt="Screenshot-4" src="https://github.com/user-attachments/assets/1a57c09e-0a3a-4d0c-add3-add9e3b07c0a" />
+<img width="1237" height="355" alt="Screenshot-4" src="https://github.com/user-attachments/assets/1a57c09e-0a3a-4d0c-add3-add9e3b07c0a" />
 
 5. Winning Screen
-
-<img src="<img width="552" height="467" alt="Screenshot-5" src="https://github.com/user-attachments/assets/345e36e7-78ce-43d4-bd55-ca022b7fbda6" />
+<img width="552" height="467" alt="Screenshot-5" src="https://github.com/user-attachments/assets/345e36e7-78ce-43d4-bd55-ca022b7fbda6" />
 
 
 ## ✨ Features
